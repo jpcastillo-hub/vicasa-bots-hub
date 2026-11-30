@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **27 nov 2026**, zona America/Guatemala.
+Corte: **30 nov 2026**, zona America/Guatemala.
 
-Total: **128** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **31** vencidos · **82** abiertos · **15** hechos.
+Total: **128** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **33** vencidos · **80** abiertos · **15** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -29,6 +29,8 @@ Las minutas de origen están en [`minutas/`](minutas/).
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
+| Instalar los 30 muebles (10 por marca) y reunir las 30 fotos de ejecución | Sebastian Morales | 27 nov 2026 | Weekly Comercial CBC-VICASA | 17 nov 2026 | Vencido |
+| Reactivar hoy los 6 ítems inactivos de Vicasa como temporales 03 (para comprarlos martes o miércoles) y copiar a Tomás | Elvira Velasquez (Walmart) | 27 nov 2026 | Reunión VICASA–Walmart | 27 nov 2026 | Vencido |
 | Enviar el avance de las negociaciones en Xela (unos 3 clientes, aprox. 1,500 cajas) | Otto Orellana / JP / Allan | 30 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
 | Enviar a Sebastián el sueldazo acordado | Otto Orellana / JP / Allan | 31 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
 | Actualizar los datos de ventas a las 11:00 | José Pablo Castillo | 4 nov 2026 | Surtido Walmart–Vicasa | 4 nov 2026 | Vencido |
@@ -65,7 +67,6 @@ Las minutas de origen están en [`minutas/`](minutas/).
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Instalar los 30 muebles (10 por marca) y reunir las 30 fotos de ejecución | Sebastian Morales | 27 nov 2026 | Weekly Comercial CBC-VICASA | 17 nov 2026 | Abierto |
 | Revisar el cierre de noviembre y evaluar un alcance parcial del incentivo el primer día de diciembre | Jesús Herrera y el equipo | 1 dic 2026 | Weekly Comercial CBC-VICASA | 9 nov 2026 | Abierto |
 | Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
 | Ajustar el pedido a 7.618 cajas según las cantidades sugeridas, sin aplicar medias tarimas de forma general | María Fernanda Mus Yupe (CBC) | Sin fecha | LOGÍSTICA-VICASA | 12 nov 2026 | Abierto |
@@ -140,7 +141,6 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Preguntar a JF qué pasa con el volumen restante de unas 900 cajas que ya tiene facturación | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 24 nov 2026 | Abierto |
 | Revisar el scraper de Unisuper para identificar por qué reporta inventarios incorrectos e intermitentes | Andrés Pinto | Sin fecha | Vicasa – Revisión (Singular) | 26 nov 2026 | Abierto |
 | Mapear el trabajo adicional (datos de GTA en dashboard y agente de Capsule) en Singular y dejar las historias listas para revisión y aprobación | Andrés Rebuly Pineda | Sin fecha | Vicasa – Revisión (Singular) | 26 nov 2026 | Abierto |
-| Reactivar hoy los 6 ítems inactivos de Vicasa como temporales 03 (para comprarlos martes o miércoles) y copiar a Tomás | Elvira Velasquez (Walmart) | 27 nov 2026 | Reunión VICASA–Walmart | 27 nov 2026 | Abierto |
 | Reenviar a Elvira el correo de solicitud de activación de los ítems y el último correo de Christian pidiéndole a Max que los active | Otto Orellana | Sin fecha | Reunión VICASA–Walmart | 27 nov 2026 | Abierto |
 
 ## Hechos
