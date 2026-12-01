@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **30 nov 2026**, zona America/Guatemala.
+Corte: **1 dic 2026**, zona America/Guatemala.
 
-Total: **139** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **33** vencidos · **91** abiertos · **15** hechos.
+Total: **139** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **34** vencidos · **90** abiertos · **15** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -62,12 +62,12 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Escribirle a Tomás (Walmart) con la pantalla del resurtido e inventario, explicar los Days On Hand (próximos 60 días de venta) y pedir reunión urgente esta tarde | Otto Orellana | 19 nov 2026 | Revisión AOP | 19 nov 2026 | Vencido |
 | Volver a reunirse a las 2:00 p. m. con los mismos asistentes para aclarar el plan de producción y ventas | Juan Miguel Castillo (convoca) / equipo | 23 nov 2026 (14:00) | Comité de Producción y Compras | 23 nov 2026 | Vencido |
 | Volver a presionar a las gerencias para que salgan rápido los traslados pendientes | Sebastian Morales | 24 nov 2026 (al salir de la reunión) | Weekly Comercial CBC-VICASA | 24 nov 2026 | Vencido |
+| Avisar hoy a Silvia sobre el tapón de Reyes (el proveedor no ha respondido; debería llegar el miércoles y de eso depende el pedido de CBC) y avisarle cuando reciba la actualización de Facturno | Carol Orellana | 30 nov 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Avisar hoy a Silvia sobre el tapón de Reyes (el proveedor no ha respondido; debería llegar el miércoles y de eso depende el pedido de CBC) y avisarle cuando reciba la actualización de Facturno | Carol Orellana | 30 nov 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Revisar el cierre de noviembre y evaluar un alcance parcial del incentivo el primer día de diciembre | Jesús Herrera y el equipo | 1 dic 2026 | Weekly Comercial CBC-VICASA | 9 nov 2026 | Abierto |
 | Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
