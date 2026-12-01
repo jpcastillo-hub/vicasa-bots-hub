@@ -2,7 +2,7 @@
 
 Corte: **1 dic 2026**, zona America/Guatemala.
 
-Total: **139** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **34** vencidos · **90** abiertos · **15** hechos.
+Total: **151** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **34** vencidos · **102** abiertos · **15** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -153,6 +153,18 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Actualizar el maestro e incorporar la parte comercial para estimar el inventario disponible | Carlos (según Read AI) | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Proceder con los furgones conseguidos para atender la necesidad de transporte | Hilda Hernández | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Coordinar con Alfonso las fechas de cierre comunicadas por los proveedores (cierran hasta el 18 dic) | Juan Miguel Castillo | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Pasarle a Sebastian la captura que mandó Víctor Ruiz de la oferta de Wells a Q215, para la investigación en la terminal | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Pasarle a Juan Miguel de 1 a 3 fechas para el workshop con el equipo de Moderno (ver agenda y espacio con Marielos; tentativo viernes 11 dic, ningún miércoles; incluye salida a ruta) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Dar seguimiento a los pedidos de Salamá (supermercados Gloria, del 20 nov aprox.) y de la Casita de Hierba para que los ingresen | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Preguntar a María Fernanda si el despacho de 137 pallets (hoy programado a Villanueva) puede ir a Naranjo | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Investigar quién está dando precios bajos de Wells (Q215) en la terminal (cliente Xiloj), revisando también quién bonifica Pepsi lata, y comunicar los hallazgos | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandar a Juan Miguel una tabla (Excel) con el presupuesto de diciembre y las palancas que corren de cada lado (Q2 de JR, 50% de escalas, Castellana, Madrileña y bonificaciones) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Conseguirle a Juan Miguel usuario y contraseña de PepsiChat (revisar el código de cliente de VICASA o crearlo como cliente nuevo) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandar los datos del canal digital: cuánto de la venta de tradicional y mayoreo entra por PepsiChat | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandar los datos de uso de bonificaciones de Castellana y Wells para decidir si en diciembre se suben, se bajan o se cambian | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandarle a Juan Miguel por escrito las condiciones del sueldazo de diciembre (cobertura tradicional 9,144, total 12,731; dos cajas por cliente en mayoreo; Q2 por caja para JR) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Enviar el inventario actualizado, con el mix que queda por agencia, para planificar el reabastecimiento | Sebastian Morales (según Read AI) | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Enviar pedidos parciales para evitar atrasos | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
 
 ## Hechos
 
