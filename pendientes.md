@@ -2,7 +2,7 @@
 
 Corte: **1 dic 2026**, zona America/Guatemala.
 
-Total: **151** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **34** vencidos · **102** abiertos · **15** hechos.
+Total: **153** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **34** vencidos · **104** abiertos · **15** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -165,6 +165,8 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Mandarle a Juan Miguel por escrito las condiciones del sueldazo de diciembre (cobertura tradicional 9,144, total 12,731; dos cajas por cliente en mayoreo; Q2 por caja para JR) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
 | Enviar el inventario actualizado, con el mix que queda por agencia, para planificar el reabastecimiento | Sebastian Morales (según Read AI) | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
 | Enviar pedidos parciales para evitar atrasos | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Entregar el trabajo de los scrapers con los ajustes del dashboard | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | 2 dic 2026 | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
+| Avisar a José Pablo cuándo eliminar la API Key que ya no se necesite, una vez comprobado que la nueva funciona | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | Sin fecha | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
 
 ## Hechos
 
