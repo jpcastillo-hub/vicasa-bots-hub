@@ -2,7 +2,7 @@
 
 Corte: **2 dic 2026**, zona America/Guatemala.
 
-Total: **153** pendientes · **10** de José (incluye compartidos con Otto y Allan) · **35** vencidos · **103** abiertos · **15** hechos.
+Total: **155** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **35** vencidos · **104** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -24,6 +24,7 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Entregar el archivo completo del diseño | José Pablo Castillo | Sin fecha | Migración web y dominio | 4 nov 2026 | Abierto |
 | Escalar con su JR y con Jesús si las ~600 cajas consignadas del mayorista de Xela cuentan para el TIU | Otto Orellana / JP / Allan | Sin fecha | Reunión logística CBC–VICASA | 29 oct 2026 | Abierto |
 | Revisar con el equipo el alcance de la visualización de los datos de GTA en el dashboard y su disponibilidad para el agente de Capsule, y confirmar los requisitos | José Pablo Castillo | Sin fecha | Vicasa – Revisión (Singular) | 26 nov 2026 | Abierto |
+| Revisar y validar la implementación (agente de WhatsApp, dashboard y MCP) y comunicar cualquier duda o incidencia a Andrés Pinto o a Miguel Ángel Pérez Benavides | José Pablo Castillo | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
 
 ## Vencidos
 
@@ -165,8 +166,8 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Mandarle a Juan Miguel por escrito las condiciones del sueldazo de diciembre (cobertura tradicional 9,144, total 12,731; dos cajas por cliente en mayoreo; Q2 por caja para JR) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
 | Enviar el inventario actualizado, con el mix que queda por agencia, para planificar el reabastecimiento | Sebastian Morales (según Read AI) | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
 | Enviar pedidos parciales para evitar atrasos | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Entregar el trabajo de los scrapers con los ajustes del dashboard | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | 2 dic 2026 | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
 | Avisar a José Pablo cuándo eliminar la API Key que ya no se necesite, una vez comprobado que la nueva funciona | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | Sin fecha | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
+| Avisar a José Pablo cuando las historias estén publicadas para que pueda aprobarlas | Andrés Pinto | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
 
 ## Hechos
 
@@ -187,3 +188,4 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Archivar el pendiente de Chimalteca, que ya fue despachado | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
 | Archivar el pendiente de Delco, que ya se vendió a servicio | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
 | Solicitar a Jesús apoyo para mejorar la visibilidad del inventario consignado (hecho: el dash de CBC ya tiene pestaña de consignaciones, 1,473.4 cajas; Weekly 17 nov) | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
+| Entregar el trabajo de los scrapers con los ajustes del dashboard (hecho: Singular lo presentó listo para revisión en Vicasa Project Review, 2 dic) | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | 2 dic 2026 | Configuración de API y scrapers (Singular) | 1 dic 2026 | Hecho |
