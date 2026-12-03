@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **2 dic 2026**, zona America/Guatemala.
+Corte: **3 dic 2026**, zona America/Guatemala.
 
-Total: **155** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **35** vencidos · **104** abiertos · **16** hechos.
+Total: **155** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **36** vencidos · **103** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -65,12 +65,12 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Volver a presionar a las gerencias para que salgan rápido los traslados pendientes | Sebastian Morales | 24 nov 2026 (al salir de la reunión) | Weekly Comercial CBC-VICASA | 24 nov 2026 | Vencido |
 | Avisar hoy a Silvia sobre el tapón de Reyes (el proveedor no ha respondido; debería llegar el miércoles y de eso depende el pedido de CBC) y avisarle cuando reciba la actualización de Facturno | Carol Orellana | 30 nov 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 | Revisar el cierre de noviembre y evaluar un alcance parcial del incentivo el primer día de diciembre | Jesús Herrera y el equipo | 1 dic 2026 | Weekly Comercial CBC-VICASA | 9 nov 2026 | Vencido |
+| Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
 | Ajustar el pedido a 7.618 cajas según las cantidades sugeridas, sin aplicar medias tarimas de forma general | María Fernanda Mus Yupe (CBC) | Sin fecha | LOGÍSTICA-VICASA | 12 nov 2026 | Abierto |
