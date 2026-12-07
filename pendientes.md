@@ -1,6 +1,6 @@
 # Pendientes VICASA
 
-Corte: **3 dic 2026**, zona America/Guatemala.
+Corte: **7 dic 2026**, zona America/Guatemala.
 
 Total: **155** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **36** vencidos · **103** abiertos · **16** hechos.
 
