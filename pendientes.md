@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **7 dic 2026**, zona America/Guatemala.
+Corte: **8 dic 2026**, zona America/Guatemala.
 
-Total: **162** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **36** vencidos · **110** abiertos · **16** hechos.
+Total: **162** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **37** vencidos · **109** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -66,12 +66,12 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Avisar hoy a Silvia sobre el tapón de Reyes (el proveedor no ha respondido; debería llegar el miércoles y de eso depende el pedido de CBC) y avisarle cuando reciba la actualización de Facturno | Carol Orellana | 30 nov 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 | Revisar el cierre de noviembre y evaluar un alcance parcial del incentivo el primer día de diciembre | Jesús Herrera y el equipo | 1 dic 2026 | Weekly Comercial CBC-VICASA | 9 nov 2026 | Vencido |
 | Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
+| Pedir a Emilia (Vigua) la nota de crédito por escalas de este año, con un Excel del cuadre («hoy si se puede»; Vigua sale de vacaciones cerca del 10 dic y Juan Miguel quiere la nota en 2026) | Carol Orellana | 7 dic 2026 | Departamental Administración | 7 dic 2026 | Vencido |
 
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Pedir a Emilia (Vigua) la nota de crédito por escalas de este año, con un Excel del cuadre («hoy si se puede»; Vigua sale de vacaciones cerca del 10 dic y Juan Miguel quiere la nota en 2026) | Carol Orellana | 7 dic 2026 | Departamental Administración | 7 dic 2026 | Abierto |
 | Llamar a Roberto para apurar la nota de crédito por escalas de Vigua y que quede en 2026 (peor escenario: se provisiona y la nota llega en enero) | Juan Miguel Castillo | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Conciliar en Odoo las notas de crédito de Vigua con importes y conceptos de volumen y exportación, y avisar a Carol Orellana y a Juan Miguel al terminar | Carlos López y Wilmer Ramírez (con Carol Orellana) | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Sustentar el cálculo de la diferencia de 2025 y solicitar el ajuste de la nota de crédito correspondiente | Carlos López | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
