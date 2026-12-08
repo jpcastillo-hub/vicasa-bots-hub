@@ -2,7 +2,7 @@
 
 Corte: **8 dic 2026**, zona America/Guatemala.
 
-Total: **162** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **37** vencidos · **109** abiertos · **16** hechos.
+Total: **177** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **37** vencidos · **124** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -72,6 +72,21 @@ Las minutas de origen están en [`minutas/`](minutas/).
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
+| Confirmar con el cliente el pedido del furgón (unas 1,100 cajas que vendería CBC; precio con 18% de descuento, Q198.50 la caja) y pasarle la información a Sebastian | Allan Cheves | 8 dic 2026 (durante el día) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Hablar con Ernesto (y con Mafer) para subir el pedido del distribuidor de Chimaltenango (213 cajas previstas frente a 1,070 sugeridas), avisar a Otto y cerrar la gestión en la jornada | Sebastian Morales | 8 dic 2026 (hoy) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Crear el código del cliente del furgón y avisarle a Cruz para que registre la venta en su territorio; estar pendiente del pedido para ingresarlo | Sebastian Morales | 8 dic 2026 (hoy) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Corregir la data y la meta del equipo de Oriente (unas 500 cajas mal atribuidas al cliente «guanaco»; meta de unas 6,500 cajas) para que los JR la vean, con incentivo complementario de USD 100 | Sebastian Morales | 9 dic 2026 («hoy o mañana») | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Revisar qué pedidos faltan por ingresar de los que envió por correo | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Llamar a los dos clientes de Chimaltenango (la Chimalteca y Camolog, San Martín Jilotepeque) para avanzar con el pedido y confirmar la demanda (Read AI lo asigna a Sebastian Morales) | Allan Cheves (según Circleback) | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Pasarle a Sebastian los datos del cliente del furgón (Evander Chivalán, incluido el DPI) para crearle código | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Avisarle a Willy que el recurso para las mantas está disponible y promover su ejecución | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Crear a VICASA como cliente (bolsón de la agencia) para hacer pedidos por PepsiChat | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Mandarle a Juan Miguel la visualización de PepsiChat | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Pedir a los mayoristas fotos de la ejecución de muebles y afiches (6 muebles al Norte y 10 a Xela) y enviarlas | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Escribir en el grupo de gerentes de ventas para que confirmen las mantas en las agencias y las ejecuten con fotos | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Hablar con Mafer sobre las agencias con inventario bajo, sobre todo del interior (Cuyotenango, Escuintla), y revisar el plan de reposición y los despachos directos en la reunión de esta semana | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Preparar un plan operativo de reposición de inventario en las agencias para el 20–31 dic | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
+| Enviar por WhatsApp los puntos pendientes de mercadeo digital para darles seguimiento | Juan Miguel Castillo | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
 | Llamar a Roberto para apurar la nota de crédito por escalas de Vigua y que quede en 2026 (peor escenario: se provisiona y la nota llega en enero) | Juan Miguel Castillo | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Conciliar en Odoo las notas de crédito de Vigua con importes y conceptos de volumen y exportación, y avisar a Carol Orellana y a Juan Miguel al terminar | Carlos López y Wilmer Ramírez (con Carol Orellana) | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Sustentar el cálculo de la diferencia de 2025 y solicitar el ajuste de la nota de crédito correspondiente | Carlos López | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
