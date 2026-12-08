@@ -2,7 +2,7 @@
 
 Corte: **7 dic 2026**, zona America/Guatemala.
 
-Total: **155** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **36** vencidos · **103** abiertos · **16** hechos.
+Total: **162** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **36** vencidos · **110** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -71,6 +71,13 @@ Las minutas de origen están en [`minutas/`](minutas/).
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
+| Pedir a Emilia (Vigua) la nota de crédito por escalas de este año, con un Excel del cuadre («hoy si se puede»; Vigua sale de vacaciones cerca del 10 dic y Juan Miguel quiere la nota en 2026) | Carol Orellana | 7 dic 2026 | Departamental Administración | 7 dic 2026 | Abierto |
+| Llamar a Roberto para apurar la nota de crédito por escalas de Vigua y que quede en 2026 (peor escenario: se provisiona y la nota llega en enero) | Juan Miguel Castillo | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
+| Conciliar en Odoo las notas de crédito de Vigua con importes y conceptos de volumen y exportación, y avisar a Carol Orellana y a Juan Miguel al terminar | Carlos López y Wilmer Ramírez (con Carol Orellana) | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
+| Sustentar el cálculo de la diferencia de 2025 y solicitar el ajuste de la nota de crédito correspondiente | Carlos López | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
+| Validar en el histórico de correos a qué corresponden las últimas dos notas de crédito y qué fue lo último que se le mandó a Vigua (criterio de precio del vidrio: ponderado o fijo) | Carol Orellana | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
+| Compartir qué indica el código de la nota de crédito revisada | Carol Orellana | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
+| Revisar los correos para determinar el total de notas de crédito de Vigua recibidas | Por definir (Read AI: «participante de la reunión») | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
 | Ajustar el pedido a 7.618 cajas según las cantidades sugeridas, sin aplicar medias tarimas de forma general | María Fernanda Mus Yupe (CBC) | Sin fecha | LOGÍSTICA-VICASA | 12 nov 2026 | Abierto |

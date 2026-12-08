@@ -1,7 +1,7 @@
 {
-  "ultima_reunion_procesada": "2026-12-02T14:42:00-06:00",
-  "ultimo_read_ai_id": "01M8W6NB42E53FPX97NRXZ68XP",
-  "ultima_fuente_procesada": "Read AI 01M8W6NB42E53FPX97NRXZ68XP (correo 1a238808ac7e5f45) · Vicasa Project Review (Singular) 2 dic 2026",
+  "ultima_reunion_procesada": "2026-12-07T16:21:00-06:00",
+  "ultimo_read_ai_id": "01M9963BB6FMFW71BP9J301X5D",
+  "ultima_fuente_procesada": "Read AI 01M9963BB6FMFW71BP9J301X5D (correos 1a2529c01c1c2993 y Circleback 1a2529ae537bb54f) · Departamental Administración 7 dic 2026",
   "pendientes_sin_minuta": [
     {
       "id": "01M6P35751N75NT1MY9B8RHMFR",
@@ -42,14 +42,14 @@
       "id": "01M98G3CSGQHMZVVJJKP46R3BN",
       "titulo": "Departamental Mercadeo y Ventas",
       "fecha": "2026-12-07T08:56:00-06:00",
-      "motivo": "Read AI grabó la reunión (08:56–09:18; asistió el Circleback de Juan Miguel) pero sin resumen ni pendientes y la transcripción salió vacía. Sin informe en Gmail al 7 dic 13:30.",
+      "motivo": "Read AI grabó la reunión (08:56–09:18; asistió el Circleback de Juan Miguel) pero sin resumen ni pendientes y la transcripción salió vacía. Sin informe de Read AI ni de Circleback en Gmail al 7 dic 18:30.",
       "ultima_revision": "2026-12-07"
     },
     {
       "id": "01M98JNCVXAE77VV4FPASEQ69Q",
       "titulo": "Mobile Recording - Dec 7",
       "fecha": "2026-12-07T09:41:00-06:00",
-      "motivo": "Grabación móvil de Read AI sin fin, participantes, resumen ni transcripción al 7 dic 13:30. No consta si es reunión VICASA; incluir solo si el contenido lo confirma.",
+      "motivo": "Grabación móvil de Read AI sin fin, participantes, resumen ni transcripción al 7 dic 18:30. No consta si es reunión VICASA; incluir solo si el contenido lo confirma.",
       "ultima_revision": "2026-12-07"
     }
   ]
