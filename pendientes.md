@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **9 dic 2026**, zona America/Guatemala.
+Corte: **10 dic 2026**, zona America/Guatemala.
 
-Total: **177** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **40** vencidos · **121** abiertos · **16** hechos.
+Total: **177** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **120** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -70,12 +70,12 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Confirmar con el cliente el pedido del furgón (unas 1,100 cajas que vendería CBC; precio con 18% de descuento, Q198.50 la caja) y pasarle la información a Sebastian | Allan Cheves | 8 dic 2026 (durante el día) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
 | Hablar con Ernesto (y con Mafer) para subir el pedido del distribuidor de Chimaltenango (213 cajas previstas frente a 1,070 sugeridas), avisar a Otto y cerrar la gestión en la jornada | Sebastian Morales | 8 dic 2026 (hoy) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
 | Crear el código del cliente del furgón y avisarle a Cruz para que registre la venta en su territorio; estar pendiente del pedido para ingresarlo | Sebastian Morales | 8 dic 2026 (hoy) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
+| Corregir la data y la meta del equipo de Oriente (unas 500 cajas mal atribuidas al cliente «guanaco»; meta de unas 6,500 cajas) para que los JR la vean, con incentivo complementario de USD 100 | Sebastian Morales | 9 dic 2026 («hoy o mañana») | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
 
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Corregir la data y la meta del equipo de Oriente (unas 500 cajas mal atribuidas al cliente «guanaco»; meta de unas 6,500 cajas) para que los JR la vean, con incentivo complementario de USD 100 | Sebastian Morales | 9 dic 2026 («hoy o mañana») | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
 | Revisar qué pedidos faltan por ingresar de los que envió por correo | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
 | Llamar a los dos clientes de Chimaltenango (la Chimalteca y Camolog, San Martín Jilotepeque) para avanzar con el pedido y confirmar la demanda (Read AI lo asigna a Sebastian Morales) | Allan Cheves (según Circleback) | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
 | Pasarle a Sebastian los datos del cliente del furgón (Evander Chivalán, incluido el DPI) para crearle código | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
