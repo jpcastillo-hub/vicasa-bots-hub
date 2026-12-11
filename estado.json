@@ -8,49 +8,42 @@
       "titulo": "Seguimientos Walmart–Vicasa",
       "fecha": "2026-11-05T08:52:00-06:00",
       "motivo": "La llamada está en Read AI, pero no generó resumen ni pendientes. Cristian Lima y Max Sosa (Walmart) no se conectaron.",
-      "ultima_revision": "2026-12-10"
+      "ultima_revision": "2026-12-11"
     },
     {
       "id": null,
       "titulo": "Comité de Producción y Compras",
       "fecha": "2026-11-16T14:00:00-06:00",
       "motivo": "En calendario; al 27 nov 13:20 no hay grabación en Read AI ni informe en Gmail. No consta si se celebró.",
-      "ultima_revision": "2026-12-10"
+      "ultima_revision": "2026-12-11"
     },
     {
       "id": null,
       "titulo": "Comité Mercadeo",
       "fecha": "2026-11-16T14:00:00-06:00",
       "motivo": "En calendario (hubo Pre-Read de Read AI); al 27 nov 13:20 no hay grabación en Read AI ni informe en Gmail. No consta si se celebró.",
-      "ultima_revision": "2026-12-10"
+      "ultima_revision": "2026-12-11"
     },
     {
       "id": "01M7QQ9JA7EG98DGF4QF5J10P8",
       "titulo": "Surtido Walmart–Vicasa",
       "fecha": "2026-11-18T10:19:00-06:00",
       "motivo": "Read AI grabó la llamada (10:19–10:34) pero sin participantes, transcripción ni resumen; no hay informe en Gmail al 18 nov 13:20.",
-      "ultima_revision": "2026-12-10"
+      "ultima_revision": "2026-12-11"
     },
     {
       "id": "01M7XBMRNJ5D6KV7WSQR57KBWM",
       "titulo": "VICASA - Revisión (Singular Agency)",
       "fecha": "2026-11-20T14:51:00-06:00",
       "motivo": "Read AI grabó la llamada (14:51–15:09, organiza Andrés Rebuly de Singular); José no se conectó. Al 20 nov 18:25 sin resumen, pendientes ni transcripción, y sin informe en Gmail.",
-      "ultima_revision": "2026-12-10"
+      "ultima_revision": "2026-12-11"
     },
     {
       "id": "01M98G3CSGQHMZVVJJKP46R3BN",
       "titulo": "Departamental Mercadeo y Ventas",
       "fecha": "2026-12-07T08:56:00-06:00",
       "motivo": "Read AI grabó la reunión (08:56–09:18; asistió el Circleback de Juan Miguel) pero sin resumen ni pendientes y la transcripción salió vacía. Sin informe de Read AI ni de Circleback en Gmail al 9 dic 08:20.",
-      "ultima_revision": "2026-12-10"
-    },
-    {
-      "id": "01M98JNCVXAE77VV4FPASEQ69Q",
-      "titulo": "Mobile Recording - Dec 7",
-      "fecha": "2026-12-07T09:41:00-06:00",
-      "motivo": "Grabación móvil de Read AI sin fin, participantes, resumen ni transcripción al 9 dic 08:20. No consta si es reunión VICASA; incluir solo si el contenido lo confirma.",
-      "ultima_revision": "2026-12-10"
+      "ultima_revision": "2026-12-11"
     }
   ]
 }

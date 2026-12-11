@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **10 dic 2026**, zona America/Guatemala.
+Corte: **11 dic 2026**, zona America/Guatemala.
 
-Total: **177** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **120** abiertos · **16** hechos.
+Total: **181** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **124** abiertos · **16** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -190,6 +190,10 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Enviar pedidos parciales para evitar atrasos | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
 | Avisar a José Pablo cuándo eliminar la API Key que ya no se necesite, una vez comprobado que la nueva funciona | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | Sin fecha | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
 | Avisar a José Pablo cuando las historias estén publicadas para que pueda aprobarlas | Andrés Pinto | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
+| Incluir la revisión de la rentabilidad y de un posible aumento de precios (para corregir márgenes) en la agenda de la primera reunión de enero, la de cierre de año y temporada | Por definir (Read AI: «Participante 2») | Primera reunión de enero 2027 | Precios y gastos comerciales | 7 dic 2026 | Abierto |
+| Revisar el modelo de gastos de noviembre | Por definir (Read AI: «Participante 2») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
+| Enviar a Otto un correo con el análisis de los incrementos, con copia a quien lo pidió (Read AI: «Participante 1») | Por definir (Read AI: «Participante 3») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
+| Indicar a la persona fija de cada Walmart que se enfoque en impulsar el producto (la colocación queda con el equipo de SEXA) | Por definir (Read AI: «Participante 1») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
 
 ## Hechos
 
