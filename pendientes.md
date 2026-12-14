@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **11 dic 2026**, zona America/Guatemala.
+Corte: **14 dic 2026**, zona America/Guatemala.
 
-Total: **181** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **124** abiertos · **16** hechos.
+Total: **191** pendientes · **11** de José (incluye compartidos con Otto y Allan) · **40** vencidos · **134** abiertos · **17** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -19,30 +19,28 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Preparar el sugerido de noviembre–diciembre con inventario por agencia, indicando cuánto va a órdenes de compra y cuánto al hub | Otto Orellana / JP / Allan | 2 nov 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Hecho |
 | Actualizar los datos de ventas a las 11:00 | José Pablo Castillo | 4 nov 2026 | Surtido Walmart–Vicasa | 4 nov 2026 | Vencido |
 | Enviar la invitación para la sesión de seguimiento del martes con Singular | José Pablo Castillo | 10 nov 2026 | Vicasa–Singular Touchpoint | 5 nov 2026 | Hecho |
+| Revisar y validar la implementación (agente de WhatsApp, dashboard y MCP) y comunicar cualquier duda o incidencia a Andrés Pinto o a Miguel Ángel Pérez Benavides | José Pablo Castillo | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
+| Revisar con el equipo el alcance de la visualización de los datos de GTA en el dashboard y su disponibilidad para el agente de Capsule, y confirmar los requisitos | José Pablo Castillo | Sin fecha | VICASA – Revisión (Singular) | 26 nov 2026 | Abierto |
 | Actualizar los pendientes para que estén listos para la presentación | José Pablo Castillo | Sin fecha | Weekly Comercial CBC-VICASA | 9 nov 2026 | Abierto |
 | Enviar una foto de los muebles al grupo | José Pablo Castillo | Sin fecha | Weekly Comercial CBC-VICASA | 9 nov 2026 | Abierto |
 | Entregar el archivo completo del diseño | José Pablo Castillo | Sin fecha | Migración web y dominio | 4 nov 2026 | Abierto |
 | Escalar con su JR y con Jesús si las ~600 cajas consignadas del mayorista de Xela cuentan para el TIU | Otto Orellana / JP / Allan | Sin fecha | Reunión logística CBC–VICASA | 29 oct 2026 | Abierto |
-| Revisar con el equipo el alcance de la visualización de los datos de GTA en el dashboard y su disponibilidad para el agente de Capsule, y confirmar los requisitos | José Pablo Castillo | Sin fecha | Vicasa – Revisión (Singular) | 26 nov 2026 | Abierto |
-| Revisar y validar la implementación (agente de WhatsApp, dashboard y MCP) y comunicar cualquier duda o incidencia a Andrés Pinto o a Miguel Ángel Pérez Benavides | José Pablo Castillo | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
 
 ## Vencidos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Instalar los 30 muebles (10 por marca) y reunir las 30 fotos de ejecución | Sebastian Morales | 27 nov 2026 | Weekly Comercial CBC-VICASA | 17 nov 2026 | Vencido |
-| Reactivar hoy los 6 ítems inactivos de Vicasa como temporales 03 (para comprarlos martes o miércoles) y copiar a Tomás | Elvira Velasquez (Walmart) | 27 nov 2026 | Reunión VICASA–Walmart | 27 nov 2026 | Vencido |
-| Enviar el avance de las negociaciones en Xela (unos 3 clientes, aprox. 1,500 cajas) | Otto Orellana / JP / Allan | 30 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
-| Enviar a Sebastián el sueldazo acordado | Otto Orellana / JP / Allan | 31 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
-| Actualizar los datos de ventas a las 11:00 | José Pablo Castillo | 4 nov 2026 | Surtido Walmart–Vicasa | 4 nov 2026 | Vencido |
 | Habilitar crédito a 30 días para Tonantel | Jesús Herrera (CBC) | 29 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Vencido |
+| Enviar el avance de las negociaciones en Xela (unos 3 clientes, aprox. 1,500 cajas) | Otto Orellana / JP / Allan | 30 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
 | Enviar a Juan el Excel de inventario por SKU y agencia, con el stockout (seteo + retenidos) | Jesús Herrera | 30 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
+| Enviar a Sebastián el sueldazo acordado | Otto Orellana / JP / Allan | 31 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
 | Hacer la minuta del sueldazo con copia a Bencomo | Jesús Herrera | 31 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
 | Enviar nota a Dani sobre el crédito de Bodega Central (bajó de Q400 mil a Q200 mil); la solicitud debe venir del JR | Jesús Herrera | 31 oct 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
 | Completar inventario en 5 agencias (1,250 cajas: Modelo 610, San Marcos 300, Atanasio 140, Naranjo 100, Xela 100) | Jesús Herrera (CBC) | 31 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Vencido |
 | Resolver la factura pendiente de Distribuidora M&L | Jesús Herrera (CBC) | 31 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Vencido |
 | Dar respuesta a la solicitud de crédito de Marcamas | Jesús Herrera (CBC) | 31 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Vencido |
 | Confirmar la fecha de los 3 furgones restantes del pedido de 5,700 cajas para CBC | Jesús Herrera (CBC) | 31 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Vencido |
+| Actualizar los datos de ventas a las 11:00 | José Pablo Castillo | 4 nov 2026 | Surtido Walmart–Vicasa | 4 nov 2026 | Vencido |
 | Enviar el PIN de WordPress (acordado para cinco minutos después, durante la reunión) | Gonzalo | 4 nov 2026 | Migración web y dominio | 4 nov 2026 | Vencido |
 | Reenviar / enviar la última orden de compra | Cristian Lima | 4 nov 2026 | Surtido Walmart–Vicasa | 4 nov 2026 | Vencido |
 | Presentar el plan de acción del hub | Jesús Herrera | 7 nov 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Vencido |
@@ -63,9 +61,10 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Escribirle a Tomás (Walmart) con la pantalla del resurtido e inventario, explicar los Days On Hand (próximos 60 días de venta) y pedir reunión urgente esta tarde | Otto Orellana | 19 nov 2026 | Revisión AOP | 19 nov 2026 | Vencido |
 | Volver a reunirse a las 2:00 p. m. con los mismos asistentes para aclarar el plan de producción y ventas | Juan Miguel Castillo (convoca) / equipo | 23 nov 2026 (14:00) | Comité de Producción y Compras | 23 nov 2026 | Vencido |
 | Volver a presionar a las gerencias para que salgan rápido los traslados pendientes | Sebastian Morales | 24 nov 2026 (al salir de la reunión) | Weekly Comercial CBC-VICASA | 24 nov 2026 | Vencido |
+| Reactivar hoy los 6 ítems inactivos de Vicasa como temporales 03 (para comprarlos martes o miércoles) y copiar a Tomás | Elvira Velasquez (Walmart) | 27 nov 2026 | Reunión VICASA–Walmart | 27 nov 2026 | Vencido |
+| Instalar los 30 muebles (10 por marca) y reunir las 30 fotos de ejecución | Sebastian Morales | 27 nov 2026 | Weekly Comercial CBC-VICASA | 17 nov 2026 | Vencido |
 | Avisar hoy a Silvia sobre el tapón de Reyes (el proveedor no ha respondido; debería llegar el miércoles y de eso depende el pedido de CBC) y avisarle cuando reciba la actualización de Facturno | Carol Orellana | 30 nov 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 | Revisar el cierre de noviembre y evaluar un alcance parcial del incentivo el primer día de diciembre | Jesús Herrera y el equipo | 1 dic 2026 | Weekly Comercial CBC-VICASA | 9 nov 2026 | Vencido |
-| Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 | Pedir a Emilia (Vigua) la nota de crédito por escalas de este año, con un Excel del cuadre («hoy si se puede»; Vigua sale de vacaciones cerca del 10 dic y Juan Miguel quiere la nota en 2026) | Carol Orellana | 7 dic 2026 | Departamental Administración | 7 dic 2026 | Vencido |
 | Confirmar con el cliente el pedido del furgón (unas 1,100 cajas que vendería CBC; precio con 18% de descuento, Q198.50 la caja) y pasarle la información a Sebastian | Allan Cheves | 8 dic 2026 (durante el día) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
 | Hablar con Ernesto (y con Mafer) para subir el pedido del distribuidor de Chimaltenango (213 cajas previstas frente a 1,070 sugeridas), avisar a Otto y cerrar la gestión en la jornada | Sebastian Morales | 8 dic 2026 (hoy) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
@@ -76,6 +75,22 @@ Las minutas de origen están en [`minutas/`](minutas/).
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
+| Avisar a Silvia, después del mediodía, si los corchos recibieron luz verde y cuándo se pueden recoger | Carol Orellana | 14 dic 2026 (después del mediodía) | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Coordinar con Carlos el ajuste del simulador de inversiones (Salutaris) para que los escenarios pesimista, más probable y optimista se apliquen de forma coherente a CAPEX, OPEX y plazo, y el escenario Actual conserve solo los datos históricos | Wicho (según Read AI) | 15 dic 2026 (revisión con Carlos) | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
+| Producir y etiquetar al menos 50 cajas de Tres Visitos | Silvia Barrios | Sin fecha | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Avisar cuántas cajas y qué productos pide cualquier orden automática recurrente de Walmart antes de despachar (Walmart solo tiene pendientes 494 packs) | Por definir (Read AI: «Participante de la reunión»; lo pidió Juan Miguel Castillo) | Sin fecha | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Comunicar al personal el último día de trabajo previsto (la línea sencilla terminaría el 18 dic), dejando abierta la posibilidad de extender la producción según las necesidades comerciales; Juan Miguel pidió que no hagan planes hasta el 23 dic | Silvia Barrios | Sin fecha | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Confirmar la propuesta de producción de Duopac (unas 167 cajas) y Reyes Blanco (100 cajas); lo habla con Otto | Juan Miguel Castillo | Sin fecha | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Analizar de forma integral el acuerdo de envase con el proveedor de vidrio y los reclamos de calidad (se deja para la negociación del próximo año, no se firma en diciembre) | Juan Miguel Castillo | 2027 (sin fecha exacta) | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Solicitar la cotización actualizada del tapón italiano (y otras opciones) y compararla con el tapón pilfer actual de la licorera | Carol Orellana | Enero 2027 (para decidir) | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Documentar el impacto en mermas, pérdida de eficiencia y costos del tapón pilfer actual | Silvia Barrios | Enero 2027 (para decidir) | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Llamar a Javier Soto y confirmar su disponibilidad para revisar las cotizaciones de maquinaria | Juan Miguel Castillo | Sin fecha | Comité de Producción y Compras | 14 dic 2026 | Abierto |
+| Incluir la revisión de la rentabilidad y de un posible aumento de precios (para corregir márgenes) en la agenda de la primera reunión de enero, la de cierre de año y temporada | Por definir (Read AI: «Participante 2») | Primera reunión de enero 2027 | Precios y gastos comerciales | 7 dic 2026 | Abierto |
+| Revisar el modelo de gastos de noviembre | Por definir (Read AI: «Participante 2») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
+| Enviar a Otto un correo con el análisis de los incrementos, con copia a quien lo pidió (Read AI: «Participante 1») | Por definir (Read AI: «Participante 3») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
+| Indicar a la persona fija de cada Walmart que se enfoque en impulsar el producto (la colocación queda con el equipo de SEXA) | Por definir (Read AI: «Participante 1») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
 | Revisar qué pedidos faltan por ingresar de los que envió por correo | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
 | Llamar a los dos clientes de Chimaltenango (la Chimalteca y Camolog, San Martín Jilotepeque) para avanzar con el pedido y confirmar la demanda (Read AI lo asigna a Sebastian Morales) | Allan Cheves (según Circleback) | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
 | Pasarle a Sebastian los datos del cliente del furgón (Evander Chivalán, incluido el DPI) para crearle código | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 8 dic 2026 | Abierto |
@@ -93,8 +108,31 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Validar en el histórico de correos a qué corresponden las últimas dos notas de crédito y qué fue lo último que se le mandó a Vigua (criterio de precio del vidrio: ponderado o fijo) | Carol Orellana | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Compartir qué indica el código de la nota de crédito revisada | Carol Orellana | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
 | Revisar los correos para determinar el total de notas de crédito de Vigua recibidas | Por definir (Read AI: «participante de la reunión») | Sin fecha | Departamental Administración | 7 dic 2026 | Abierto |
-| Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
+| Avisar a José Pablo cuando las historias estén publicadas para que pueda aprobarlas | Andrés Pinto | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
+| Avisar a José Pablo cuándo eliminar la API Key que ya no se necesite, una vez comprobado que la nueva funciona | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | Sin fecha | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
+| Pasarle a Sebastian la captura que mandó Víctor Ruiz de la oferta de Wells a Q215, para la investigación en la terminal | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Pasarle a Juan Miguel de 1 a 3 fechas para el workshop con el equipo de Moderno (ver agenda y espacio con Marielos; tentativo viernes 11 dic, ningún miércoles; incluye salida a ruta) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Dar seguimiento a los pedidos de Salamá (supermercados Gloria, del 20 nov aprox.) y de la Casita de Hierba para que los ingresen | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Preguntar a María Fernanda si el despacho de 137 pallets (hoy programado a Villanueva) puede ir a Naranjo | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Investigar quién está dando precios bajos de Wells (Q215) en la terminal (cliente Xiloj), revisando también quién bonifica Pepsi lata, y comunicar los hallazgos | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandar a Juan Miguel una tabla (Excel) con el presupuesto de diciembre y las palancas que corren de cada lado (Q2 de JR, 50% de escalas, Castellana, Madrileña y bonificaciones) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Conseguirle a Juan Miguel usuario y contraseña de PepsiChat (revisar el código de cliente de VICASA o crearlo como cliente nuevo) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandar los datos del canal digital: cuánto de la venta de tradicional y mayoreo entra por PepsiChat | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandar los datos de uso de bonificaciones de Castellana y Wells para decidir si en diciembre se suben, se bajan o se cambian | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Mandarle a Juan Miguel por escrito las condiciones del sueldazo de diciembre (cobertura tradicional 9,144, total 12,731; dos cajas por cliente en mayoreo; Q2 por caja para JR) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Enviar el inventario actualizado, con el mix que queda por agencia, para planificar el reabastecimiento | Sebastian Morales (según Read AI) | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Enviar pedidos parciales para evitar atrasos | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
+| Pasar a Silvia las cantidades de Farolazo para Walmart (unas 280 cajas de botella; Otto las tiene de la vez pasada) | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Actualizar el artefacto con CDC y Walmart (ajustar SKUs de CDC y meter en Walmart los tres packs: Farolazo, Brisa y media botella de Presidente Blanco) y avisar al equipo | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Preparar un forecast con las cantidades actualizadas | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Revisar si aún falta cumplir lo comprometido de TRIPAC | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Validar cuántos packs hay y cuántos hay que armar para convertir en producto terminado para Walmart, y pasarle el número a Juan Miguel | Silvia Barrios | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Actualizar el maestro e incorporar la parte comercial para estimar el inventario disponible | Carlos (según Read AI) | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Proceder con los furgones conseguidos para atender la necesidad de transporte | Hilda Hernández | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Coordinar con Alfonso las fechas de cierre comunicadas por los proveedores (cierran hasta el 18 dic) | Juan Miguel Castillo | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
+| Reenviar a Elvira el correo de solicitud de activación de los ítems y el último correo de Christian pidiéndole a Max que los active | Otto Orellana | Sin fecha | Reunión VICASA–Walmart | 27 nov 2026 | Abierto |
+| Revisar el scraper de Unisuper para identificar por qué reporta inventarios incorrectos e intermitentes | Andrés Pinto | Sin fecha | VICASA – Revisión (Singular) | 26 nov 2026 | Abierto |
+| Mapear el trabajo adicional (datos de GTA en dashboard y agente de Capsule) en Singular y dejar las historias listas para revisión y aprobación | Andrés Rebuly Pineda | Sin fecha | VICASA – Revisión (Singular) | 26 nov 2026 | Abierto |
 | Ajustar el pedido a 7.618 cajas según las cantidades sugeridas, sin aplicar medias tarimas de forma general | María Fernanda Mus Yupe (CBC) | Sin fecha | LOGÍSTICA-VICASA | 12 nov 2026 | Abierto |
 | Llevar el producto a la próxima reunión | Juan Miguel Castillo | Sin fecha | Revisión Pedido Vicasa | 12 nov 2026 | Abierto |
 | Actualizar la distribución de tarimas | Por definir | Sin fecha | Revisión Pedido Vicasa | 12 nov 2026 | Abierto |
@@ -165,53 +203,23 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Mandar a Sebastián el teléfono de Bodega Central | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 24 nov 2026 | Abierto |
 | Llamar a Bodega Central (top 3 de Xela, ~4,500 cajas) para destrabar el crédito con la consigna a 30 días, cuando Allan le pase el número | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 24 nov 2026 | Abierto |
 | Preguntar a JF qué pasa con el volumen restante de unas 900 cajas que ya tiene facturación | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 24 nov 2026 | Abierto |
-| Revisar el scraper de Unisuper para identificar por qué reporta inventarios incorrectos e intermitentes | Andrés Pinto | Sin fecha | Vicasa – Revisión (Singular) | 26 nov 2026 | Abierto |
-| Mapear el trabajo adicional (datos de GTA en dashboard y agente de Capsule) en Singular y dejar las historias listas para revisión y aprobación | Andrés Rebuly Pineda | Sin fecha | Vicasa – Revisión (Singular) | 26 nov 2026 | Abierto |
-| Reenviar a Elvira el correo de solicitud de activación de los ítems y el último correo de Christian pidiéndole a Max que los active | Otto Orellana | Sin fecha | Reunión VICASA–Walmart | 27 nov 2026 | Abierto |
-| Pasar a Silvia las cantidades de Farolazo para Walmart (unas 280 cajas de botella; Otto las tiene de la vez pasada) | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Actualizar el artefacto con CDC y Walmart (ajustar SKUs de CDC y meter en Walmart los tres packs: Farolazo, Brisa y media botella de Presidente Blanco) y avisar al equipo | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Preparar un forecast con las cantidades actualizadas | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Revisar si aún falta cumplir lo comprometido de TRIPAC | Otto Orellana | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Validar cuántos packs hay y cuántos hay que armar para convertir en producto terminado para Walmart, y pasarle el número a Juan Miguel | Silvia Barrios | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Actualizar el maestro e incorporar la parte comercial para estimar el inventario disponible | Carlos (según Read AI) | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Proceder con los furgones conseguidos para atender la necesidad de transporte | Hilda Hernández | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Coordinar con Alfonso las fechas de cierre comunicadas por los proveedores (cierran hasta el 18 dic) | Juan Miguel Castillo | Sin fecha | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Pasarle a Sebastian la captura que mandó Víctor Ruiz de la oferta de Wells a Q215, para la investigación en la terminal | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Pasarle a Juan Miguel de 1 a 3 fechas para el workshop con el equipo de Moderno (ver agenda y espacio con Marielos; tentativo viernes 11 dic, ningún miércoles; incluye salida a ruta) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Dar seguimiento a los pedidos de Salamá (supermercados Gloria, del 20 nov aprox.) y de la Casita de Hierba para que los ingresen | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Preguntar a María Fernanda si el despacho de 137 pallets (hoy programado a Villanueva) puede ir a Naranjo | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Investigar quién está dando precios bajos de Wells (Q215) en la terminal (cliente Xiloj), revisando también quién bonifica Pepsi lata, y comunicar los hallazgos | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Mandar a Juan Miguel una tabla (Excel) con el presupuesto de diciembre y las palancas que corren de cada lado (Q2 de JR, 50% de escalas, Castellana, Madrileña y bonificaciones) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Conseguirle a Juan Miguel usuario y contraseña de PepsiChat (revisar el código de cliente de VICASA o crearlo como cliente nuevo) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Mandar los datos del canal digital: cuánto de la venta de tradicional y mayoreo entra por PepsiChat | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Mandar los datos de uso de bonificaciones de Castellana y Wells para decidir si en diciembre se suben, se bajan o se cambian | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Mandarle a Juan Miguel por escrito las condiciones del sueldazo de diciembre (cobertura tradicional 9,144, total 12,731; dos cajas por cliente en mayoreo; Q2 por caja para JR) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Enviar el inventario actualizado, con el mix que queda por agencia, para planificar el reabastecimiento | Sebastian Morales (según Read AI) | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Enviar pedidos parciales para evitar atrasos | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 1 dic 2026 | Abierto |
-| Avisar a José Pablo cuándo eliminar la API Key que ya no se necesite, una vez comprobado que la nueva funciona | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | Sin fecha | Configuración de API y scrapers (Singular) | 1 dic 2026 | Abierto |
-| Avisar a José Pablo cuando las historias estén publicadas para que pueda aprobarlas | Andrés Pinto | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
-| Incluir la revisión de la rentabilidad y de un posible aumento de precios (para corregir márgenes) en la agenda de la primera reunión de enero, la de cierre de año y temporada | Por definir (Read AI: «Participante 2») | Primera reunión de enero 2027 | Precios y gastos comerciales | 7 dic 2026 | Abierto |
-| Revisar el modelo de gastos de noviembre | Por definir (Read AI: «Participante 2») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
-| Enviar a Otto un correo con el análisis de los incrementos, con copia a quien lo pidió (Read AI: «Participante 1») | Por definir (Read AI: «Participante 3») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
-| Indicar a la persona fija de cada Walmart que se enfoque en impulsar el producto (la colocación queda con el equipo de SEXA) | Por definir (Read AI: «Participante 1») | Sin fecha | Precios y gastos comerciales | 7 dic 2026 | Abierto |
 
 ## Hechos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Implementar la descarga de ventas diarias de GTA después de revisar con Suseli la guía y las diferencias con las ventas mensuales (hecho: el bot de GTA ya corrió automáticamente; Revisión Singular 26 nov) | Andrés Pinto | Sin fecha | Vicasa – Touchpoint (Singular) | 10 nov 2026 | Hecho |
-| Preparar el sugerido de noviembre–diciembre con inventario por agencia, indicando cuánto va a órdenes de compra y cuánto al hub | Otto Orellana / JP / Allan | 2 nov 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Hecho |
-| Enviar la invitación para la sesión de seguimiento del martes con Singular | José Pablo Castillo | 10 nov 2026 | Vicasa–Singular Touchpoint | 5 nov 2026 | Hecho |
-| Llevar el jueves una propuesta de inventario en una agencia principal por región | Juan Miguel Castillo y el equipo comercial | 29 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
-| Evaluar una propuesta para enviar inventario a una agencia por región cuando los clientes no compren cantidades pequeñas | Otto Orellana y Allan Cheves | 29 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
-| Incluir el inventario consignado en Power BI (~1,200 cajas) (hecho: el dash de CBC ya tiene pestaña de consignaciones, 1,473.4 cajas; Weekly 17 nov) | Jesús Herrera (CBC) | 31 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
-| Pedir a Sergio la sesión previa a Euler y César, y avisar a VICASA | Jesús Herrera | 2–3 nov 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Hecho |
+| Entregar el trabajo de los scrapers con los ajustes del dashboard (hecho: Singular lo presentó listo para revisión en Vicasa Project Review, 2 dic) | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | 2 dic 2026 | Configuración de API y scrapers (Singular) | 1 dic 2026 | Hecho |
+| Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones (hecho: la doble línea estaba en marcha y concluiría el viernes 18 dic, según el Comité de Producción y Compras del 14 dic) | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Hecho |
 | Enviar la convocatoria para la revisión de las 16:30 del formato de pedido (la revisión se hizo el 12 nov) | Juan Miguel Castillo | 12 nov 2026 | LOGÍSTICA-VICASA | 12 nov 2026 | Hecho |
 | Adaptar el formato recibido con el inventario disponible y preparar la propuesta de cantidades por agencia (presentada en la Revisión Pedido Vicasa del 12 nov) | Juan Miguel Castillo | 12 nov 2026 (revisión 16:30) | LOGÍSTICA-VICASA | 12 nov 2026 | Hecho |
-| Coordinar una sesión interna para mapear los esfuerzos de implementación y presentar la propuesta al equipo la semana siguiente | Andrés Rebuly Pineda | Semana del 9–13 nov 2026 | Vicasa–Singular Touchpoint | 5 nov 2026 | Hecho |
 | Consultar cómo obtener visibilidad de los productos consignados (hecho: el dash de CBC ya tiene pestaña de consignaciones, 1,473.4 cajas; Weekly 17 nov) | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 9 nov 2026 | Hecho |
+| Coordinar una sesión interna para mapear los esfuerzos de implementación y presentar la propuesta al equipo la semana siguiente | Andrés Rebuly Pineda | Semana del 9–13 nov 2026 | Vicasa–Singular Touchpoint | 5 nov 2026 | Hecho |
+| Implementar la descarga de ventas diarias de GTA después de revisar con Suseli la guía y las diferencias con las ventas mensuales (hecho: el bot de GTA ya corrió automáticamente; Revisión Singular 26 nov) | Andrés Pinto | Sin fecha | Vicasa – Touchpoint (Singular) | 10 nov 2026 | Hecho |
 | Informar al equipo cuando Mafer responda | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 3 nov 2026 | Hecho |
+| Pedir a Sergio la sesión previa a Euler y César, y avisar a VICASA | Jesús Herrera | 2–3 nov 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Hecho |
 | Archivar el pendiente de Chimalteca, que ya fue despachado | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
+| Llevar el jueves una propuesta de inventario en una agencia principal por región | Juan Miguel Castillo y el equipo comercial | 29 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
 | Archivar el pendiente de Delco, que ya se vendió a servicio | Por definir | Sin fecha | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
 | Solicitar a Jesús apoyo para mejorar la visibilidad del inventario consignado (hecho: el dash de CBC ya tiene pestaña de consignaciones, 1,473.4 cajas; Weekly 17 nov) | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
-| Entregar el trabajo de los scrapers con los ajustes del dashboard (hecho: Singular lo presentó listo para revisión en Vicasa Project Review, 2 dic) | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | 2 dic 2026 | Configuración de API y scrapers (Singular) | 1 dic 2026 | Hecho |
+| Evaluar una propuesta para enviar inventario a una agencia por región cuando los clientes no compren cantidades pequeñas | Otto Orellana y Allan Cheves | 29 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
+| Incluir el inventario consignado en Power BI (~1,200 cajas) (hecho: el dash de CBC ya tiene pestaña de consignaciones, 1,473.4 cajas; Weekly 17 nov) | Jesús Herrera (CBC) | 31 oct 2026 | Weekly Comercial CBC-VICASA | 27 oct 2026 | Hecho |
