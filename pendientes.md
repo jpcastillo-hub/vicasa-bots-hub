@@ -2,7 +2,7 @@
 
 Corte: **15 dic 2026**, zona America/Guatemala.
 
-Total: **204** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **146** abiertos · **17** hechos.
+Total: **210** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **151** abiertos · **18** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -83,11 +83,16 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Comunicar a El Guanaco un plazo de 24 horas para confirmar la propuesta de precio del furgón, antes del cierre de planta (vacaciones desde el 18 dic); lo pidió Juan Miguel | Por definir (Allan Cheves informó que el cliente no responde) | 16 dic 2026 (plazo de 24 horas) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Completar la distribución de mantas (van 275 de 500) y muebles (van 18 de 30) a las agencias | Equipo (Circleback lo asigna a Allan Cheves) | Esta semana (al 18 dic 2026) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
+| Compartir la guía para usar el código y elegir los números | Sebastian Morales | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
+| Revisar el problema de selección y volumen en el tablero | Otto Orellana | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
+| Coordinar con Allan la identificación y clasificación de los clientes en la tabla de clientes | Otto Orellana | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
+| Avisar a Sebastian cuando haya novedades sobre el filtrado de clientes (cuando Allan tenga disponibilidad) | Otto Orellana | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
+| Responder sobre PepsiChat (visibilidad del banner) cuando reciba la contestación pendiente | Sebastian Morales | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
+| Actualizar el histórico de Casa 2025 (las ventas no cuadraban; aclarar si incluye distribuidores) | Sebastian Morales | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
 | Verificar y actualizar los datos de ventas de Metro, incluidos los clientes que faltan (y Sendalsa, según Read AI), y enviar la versión corregida | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Enviar los datos de ventas de Litoral | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Revisar con Aaron el archivo por región y compartir la información corregida | Otto Orellana | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Crear y enviar el código general de acceso a PepsiChat | Por definir (Read AI: «Participante de la sala») | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
-| Confirmar la cantidad y la marca de los muebles que deben enviarse a cada agencia | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Coordinar con logística el envío de los muebles a las agencias cuando Sebastian confirme la asignación | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Confirmar a Allan cuándo llega el traslado de producto para Atanasio (Read AI: «Tanacio»; de 120 cajas preventendidas solo salieron 20 para Importaciones Alice) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Dar seguimiento a la llegada del producto para Atanasio y coordinar su facturación con el vendedor | Allan Cheves | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
@@ -221,6 +226,7 @@ Las minutas de origen están en [`minutas/`](minutas/).
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
+| Confirmar la cantidad y la marca de los muebles que deben enviarse a cada agencia (hecho: en Revision Clientes Vicasa del 15 dic se confirmó que la distribución de muebles ya se envió) | Sebastian Morales | Sin fecha | Weekly Comercial CBC-VICASA | 15 dic 2026 | Hecho |
 | Entregar el trabajo de los scrapers con los ajustes del dashboard (hecho: Singular lo presentó listo para revisión en Vicasa Project Review, 2 dic) | Singular (sala de Andrés Pinto; Read AI no identifica a la persona) | 2 dic 2026 | Configuración de API y scrapers (Singular) | 1 dic 2026 | Hecho |
 | Llamar al personal y armar la doble línea desde el miércoles (sin horas extras), con apoyo de Carol en las llamadas y validaciones (hecho: la doble línea estaba en marcha y concluiría el viernes 18 dic, según el Comité de Producción y Compras del 14 dic) | Silvia Barrios (con apoyo de Carol Orellana) | 2 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Hecho |
 | Enviar la convocatoria para la revisión de las 16:30 del formato de pedido (la revisión se hizo el 12 nov) | Juan Miguel Castillo | 12 nov 2026 | LOGÍSTICA-VICASA | 12 nov 2026 | Hecho |
