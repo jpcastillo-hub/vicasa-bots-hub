@@ -19,8 +19,8 @@ Revisión de metas e incentivos de diciembre, brechas de ventas por cliente y re
 - La distribución de mantas y muebles debe completarse esta semana (Juan Miguel quiere el 100%).
 
 ## Acuerdos y pendientes
-- **José Pablo Castillo** · Preparar el dashboard por región para la revisión virtual de las 12:00. 15 dic 2026 (revisión de las 12:00).
-- **Por definir (Read AI: «Participante de la sala»)** · Enviar la invitación para la reunión virtual de revisión regional de las 12:00. 15 dic 2026 (12:00).
+- **José Pablo Castillo** · Preparar el dashboard por región para la revisión virtual de las 12:00. 15 dic 2026 (revisión de las 12:00). Vencido, sin confirmación posterior.
+- **Por definir (Read AI: «Participante de la sala»)** · Enviar la invitación para la reunión virtual de revisión regional de las 12:00. 15 dic 2026 (12:00). Vencido, sin confirmación posterior.
 - **Por definir (Allan Cheves informó que el cliente no responde)** · Comunicar a El Guanaco un plazo de 24 horas para confirmar la propuesta de precio del furgón, antes del cierre de planta (vacaciones desde el 18 dic); lo pidió Juan Miguel. 16 dic 2026 (plazo de 24 horas).
 - **Equipo (Circleback lo asigna a Allan Cheves)** · Completar la distribución de mantas (van 275 de 500) y muebles (van 18 de 30) a las agencias. Esta semana (al 18 dic 2026).
 - **Allan Cheves** · Verificar y actualizar los datos de ventas de Metro, incluidos los clientes que faltan (y Sendalsa, según Read AI), y enviar la versión corregida. Sin fecha.

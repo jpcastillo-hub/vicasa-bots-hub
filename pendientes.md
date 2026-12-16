@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **15 dic 2026**, zona America/Guatemala.
+Corte: **16 dic 2026**, zona America/Guatemala.
 
-Total: **210** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **41** vencidos · **151** abiertos · **18** hechos.
+Total: **210** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **44** vencidos · **148** abiertos · **18** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -19,7 +19,7 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Preparar el sugerido de noviembre–diciembre con inventario por agencia, indicando cuánto va a órdenes de compra y cuánto al hub | Otto Orellana / JP / Allan | 2 nov 2026 | Reunión logística CBC–VICASA | 29 oct 2026 | Hecho |
 | Actualizar los datos de ventas a las 11:00 | José Pablo Castillo | 4 nov 2026 | Surtido Walmart–Vicasa | 4 nov 2026 | Vencido |
 | Enviar la invitación para la sesión de seguimiento del martes con Singular | José Pablo Castillo | 10 nov 2026 | Vicasa–Singular Touchpoint | 5 nov 2026 | Hecho |
-| Preparar el dashboard por región para la revisión virtual de las 12:00 | José Pablo Castillo | 15 dic 2026 (revisión de las 12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
+| Preparar el dashboard por región para la revisión virtual de las 12:00 | José Pablo Castillo | 15 dic 2026 (revisión de las 12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
 | Revisar y validar la implementación (agente de WhatsApp, dashboard y MCP) y comunicar cualquier duda o incidencia a Andrés Pinto o a Miguel Ángel Pérez Benavides | José Pablo Castillo | Sin fecha | Vicasa Project Review (Singular) | 2 dic 2026 | Abierto |
 | Revisar con el equipo el alcance de la visualización de los datos de GTA en el dashboard y su disponibilidad para el agente de Capsule, y confirmar los requisitos | José Pablo Castillo | Sin fecha | VICASA – Revisión (Singular) | 26 nov 2026 | Abierto |
 | Actualizar los pendientes para que estén listos para la presentación | José Pablo Castillo | Sin fecha | Weekly Comercial CBC-VICASA | 9 nov 2026 | Abierto |
@@ -72,13 +72,14 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Crear el código del cliente del furgón y avisarle a Cruz para que registre la venta en su territorio; estar pendiente del pedido para ingresarlo | Sebastian Morales | 8 dic 2026 (hoy) | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
 | Corregir la data y la meta del equipo de Oriente (unas 500 cajas mal atribuidas al cliente «guanaco»; meta de unas 6,500 cajas) para que los JR la vean, con incentivo complementario de USD 100 | Sebastian Morales | 9 dic 2026 («hoy o mañana») | Weekly Comercial CBC-VICASA | 8 dic 2026 | Vencido |
 | Avisar a Silvia, después del mediodía, si los corchos recibieron luz verde y cuándo se pueden recoger | Carol Orellana | 14 dic 2026 (después del mediodía) | Comité de Producción y Compras | 14 dic 2026 | Vencido |
+| Preparar el dashboard por región para la revisión virtual de las 12:00 | José Pablo Castillo | 15 dic 2026 (revisión de las 12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
+| Enviar la invitación para la reunión virtual de revisión regional de las 12:00 | Por definir (Read AI: «Participante de la sala») | 15 dic 2026 (12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
+| Coordinar con Carlos el ajuste del simulador de inversiones (Salutaris) para que los escenarios pesimista, más probable y optimista se apliquen de forma coherente a CAPEX, OPEX y plazo, y el escenario Actual conserve solo los datos históricos | Wicho (según Read AI) | 15 dic 2026 (revisión con Carlos) | Comité de Producción y Compras | 14 dic 2026 | Vencido |
 
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Enviar la invitación para la reunión virtual de revisión regional de las 12:00 | Por definir (Read AI: «Participante de la sala») | 15 dic 2026 (12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
-| Coordinar con Carlos el ajuste del simulador de inversiones (Salutaris) para que los escenarios pesimista, más probable y optimista se apliquen de forma coherente a CAPEX, OPEX y plazo, y el escenario Actual conserve solo los datos históricos | Wicho (según Read AI) | 15 dic 2026 (revisión con Carlos) | Comité de Producción y Compras | 14 dic 2026 | Abierto |
 | Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
 | Comunicar a El Guanaco un plazo de 24 horas para confirmar la propuesta de precio del furgón, antes del cierre de planta (vacaciones desde el 18 dic); lo pidió Juan Miguel | Por definir (Allan Cheves informó que el cliente no responde) | 16 dic 2026 (plazo de 24 horas) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Completar la distribución de mantas (van 275 de 500) y muebles (van 18 de 30) a las agencias | Equipo (Circleback lo asigna a Allan Cheves) | Esta semana (al 18 dic 2026) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |

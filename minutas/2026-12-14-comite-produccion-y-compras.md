@@ -29,7 +29,7 @@ Revisión del plan de producción y ventas de diciembre, inventarios, pedidos es
 - **Carol Orellana** · Solicitar la cotización actualizada del tapón italiano (y otras opciones) y compararla con el tapón pilfer actual de la licorera. Enero 2027 (para decidir).
 - **Silvia Barrios** · Documentar el impacto en mermas, pérdida de eficiencia y costos del tapón pilfer actual. Enero 2027 (para decidir).
 - **Juan Miguel Castillo** · Llamar a Javier Soto y confirmar su disponibilidad para revisar las cotizaciones de maquinaria. Sin fecha.
-- **Wicho (según Read AI)** · Coordinar con Carlos el ajuste del simulador de inversiones (Salutaris) para que los escenarios pesimista, más probable y optimista se apliquen de forma coherente a CAPEX, OPEX y plazo, y el escenario Actual conserve solo los datos históricos. 15 dic 2026 (revisión con Carlos).
+- **Wicho (según Read AI)** · Coordinar con Carlos el ajuste del simulador de inversiones (Salutaris) para que los escenarios pesimista, más probable y optimista se apliquen de forma coherente a CAPEX, OPEX y plazo, y el escenario Actual conserve solo los datos históricos. 15 dic 2026 (revisión con Carlos). Vencido, sin confirmación posterior.
 
 ## Temas abiertos / riesgos
 - Quedaban 2,400 unidades por trasladar desde bodega; doble línea termina el viernes con 3,400 cajas proyectadas en la semana; entrega de 800 cajas a La Bodegona y dos cargas de Disney en curso.
