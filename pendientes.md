@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **16 dic 2026**, zona America/Guatemala.
+Corte: **17 dic 2026**, zona America/Guatemala.
 
-Total: **210** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **44** vencidos · **148** abiertos · **18** hechos.
+Total: **210** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **45** vencidos · **147** abiertos · **18** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -75,13 +75,13 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Preparar el dashboard por región para la revisión virtual de las 12:00 | José Pablo Castillo | 15 dic 2026 (revisión de las 12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
 | Enviar la invitación para la reunión virtual de revisión regional de las 12:00 | Por definir (Read AI: «Participante de la sala») | 15 dic 2026 (12:00) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
 | Coordinar con Carlos el ajuste del simulador de inversiones (Salutaris) para que los escenarios pesimista, más probable y optimista se apliquen de forma coherente a CAPEX, OPEX y plazo, y el escenario Actual conserve solo los datos históricos | Wicho (según Read AI) | 15 dic 2026 (revisión con Carlos) | Comité de Producción y Compras | 14 dic 2026 | Vencido |
+| Comunicar a El Guanaco un plazo de 24 horas para confirmar la propuesta de precio del furgón, antes del cierre de planta (vacaciones desde el 18 dic); lo pidió Juan Miguel | Por definir (Allan Cheves informó que el cliente no responde) | 16 dic 2026 (plazo de 24 horas) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
 
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
 | Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Abierto |
-| Comunicar a El Guanaco un plazo de 24 horas para confirmar la propuesta de precio del furgón, antes del cierre de planta (vacaciones desde el 18 dic); lo pidió Juan Miguel | Por definir (Allan Cheves informó que el cliente no responde) | 16 dic 2026 (plazo de 24 horas) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Completar la distribución de mantas (van 275 de 500) y muebles (van 18 de 30) a las agencias | Equipo (Circleback lo asigna a Allan Cheves) | Esta semana (al 18 dic 2026) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Abierto |
 | Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
 | Compartir la guía para usar el código y elegir los números | Sebastian Morales | Sin fecha | Revision Clientes Vicasa | 15 dic 2026 | Abierto |
