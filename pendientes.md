@@ -1,8 +1,8 @@
 # Pendientes VICASA
 
-Corte: **21 dic 2026**, zona America/Guatemala.
+Corte: **22 dic 2026**, zona America/Guatemala.
 
-Total: **215** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **47** vencidos · **150** abiertos · **18** hechos.
+Total: **215** pendientes · **12** de José (incluye compartidos con Otto y Allan) · **48** vencidos · **149** abiertos · **18** hechos.
 
 Un pendiente se marca Hecho solo si una reunión o un correo posterior lo confirma. Los responsables y las fechas salen de las fuentes; si no constaban, queda «Por definir» o «Sin fecha».
 
@@ -79,11 +79,12 @@ Las minutas de origen están en [`minutas/`](minutas/).
 | Completar la distribución de mantas (van 275 de 500) y muebles (van 18 de 30) a las agencias | Equipo (Circleback lo asigna a Allan Cheves) | Esta semana (al 18 dic 2026) | Weekly Comercial CBC-VICASA | 15 dic 2026 | Vencido |
 | Programar los packs de Vivaldi para la semana del 15 al 20 de diciembre (Javier dio fechas para pintar hasta el 16 y 17 dic) | Silvia Barrios | Semana 15–20 dic 2026 | Comité de Producción y Compras | 30 nov 2026 | Vencido |
 
+| Revisar el pedido de Nicaragua, confirmar disponibilidad de productos para prepararlo a finales de mes (despacho 4 ene) y enviarlo hoy para tramitar permisos en Nicaragua | Otto Orellana | 21 dic 2026 (envío para permisos; despacho 4 ene 2027) | Comité de Producción y Compras | 21 dic 2026 | Vencido |
+
 ## Resto abiertos
 
 | Pendiente | Responsable | Fecha límite | Reunión | Fecha reunión | Estado |
 | --- | --- | --- | --- | --- | --- |
-| Revisar el pedido de Nicaragua, confirmar disponibilidad de productos para prepararlo a finales de mes (despacho 4 ene) y enviarlo hoy para tramitar permisos en Nicaragua | Otto Orellana | 21 dic 2026 (envío para permisos; despacho 4 ene 2027) | Comité de Producción y Compras | 21 dic 2026 | Abierto |
 | Revisar la capacidad de estante para 2027 en julio o agosto, antes de que comience la temporada | El equipo | Jul–ago 2027 | Surtido Walmart–Vicasa | 4 nov 2026 | Abierto |
 | Llamar a Hilda para confirmar la identificación del producto Jerez Tinto (en la reunión Otto confirmó que corresponde a Presidente Tinto) | Luis Felipe Castillo Rohrmann | Sin fecha | Comité de Producción y Compras | 21 dic 2026 | Abierto |
 | Informar a Carol sobre el asunto pendiente | Luis Felipe Castillo Rohrmann | Sin fecha | Comité de Producción y Compras | 21 dic 2026 | Abierto |
